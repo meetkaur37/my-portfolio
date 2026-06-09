@@ -1,0 +1,132 @@
+/* BASE */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI";
+    background: #0b0f1a;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* LIGHT MODE */
+body.light {
+    background: #f5f7fb;
+    color: #0b0f1a;
+}
+
+/* PROGRESS BAR */
+.progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 0%;
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    z-index: 9999;
+}
+
+/* NAVBAR */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* 🔥 THIS is the missing piece */
+    padding: 18px 50px;
+    position: sticky;
+    top: 0;
+    background: rgba(10, 15, 30, 0.75);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    z-index: 1000;
+}
+
+body.light .topbar {
+    background: rgba(255, 255, 255, 0.8);
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 64px;
+    font-weight: 600;
+}
+
+.hero h2 {
+    color: #4facfe;
+    font-weight: 400;
+}
+
+/* SECTIONS */
+.section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 100px 40px;
+
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+}
+
+.section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* HEADINGS */
+h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+.card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 22px;
+    border-radius: 16px;
+    margin-top: 15px;
+    transition: 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: #4facfe;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+/* BUTTONS */
+.actions button,
+.actions a {
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* button style */
+.actions button {
+    background: #9a9c9f;
+    color: white;
+}
+
+/* link style (LinkedIn) */
+.actions a {
+    background: #9a9c9f;
+    color: inherit;
+}
